@@ -35,8 +35,10 @@ Transformers and PyTorch with:
 🤗 Transformers and Flax:
 `pip install transformers[flax]`
 
-Finally, check if 🤗 Transformers has been properly installed by running the following command. It will download a pretrained model:
-`python -c "from transformers import pipeline; print(pipeline('sentiment-analysis')('we love you'))"`
+Finally, check if 🤗 Transformers has been properly installed by running the following command. It will download a pre-trained model:
+
+`python -c "from transformers import pipeline; 
+ print(pipeline('sentiment-analysis')('we love you'))"`
 
 Then print out the label and score:
 
